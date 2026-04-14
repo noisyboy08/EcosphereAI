@@ -1,0 +1,55 @@
+{
+  "status": "success",
+  "data": {
+    "location": "40002",
+    "propertyType": "Residential",
+    "overallRisk": {
+      "level": "Medium",
+      "score": 44,
+      "color": "#f59e0b",
+      "description": "Moderate climate risks present - consider preventive measures"
+    },
+    "riskFactors": {
+      "flood": {
+        "score": 54,
+        "level": "High",
+        "description": "Risk of flooding from heavy rainfall, storm surge, or river overflow"
+      },
+      "fire": {
+        "score": 32,
+        "level": "Medium",
+        "description": "Risk of wildfire damage based on vegetation, weather patterns, and historical data"
+      },
+      "wind": {
+        "score": 43,
+        "level": "Medium",
+        "description": "Risk from strong winds, hurricanes, or severe storms"
+      },
+      "heat": {
+        "score": 49,
+        "level": "Medium",
+        "description": "Risk from extreme heat events and prolonged high temperatures"
+      }
+    },
+    "projections": {
+      "timeframe": "10-year outlook",
+      "trends": {
+        "flood": 68,
+        "fire": 38,
+        "wind": 49,
+        "heat": 65
+      },
+      "summary": "Climate risks are expected to increase moderately over the next decade"
+    },
+    "recommendations": [
+      "Install flood barriers and improve drainage systems",
+      "Consider flood insurance and emergency evacuation plans",
+      "Strengthen structural connections and roofing systems",
+      "Remove or secure potential flying debris",
+      "Improve building insulation and cooling systems",
+      "Install heat-resistant materials and shading"
+    ],
+    "lastUpdated": "2025-08-16",
+    "confidence": "High"
+  }
+}
